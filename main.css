@@ -1,0 +1,137 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    background: #F2FAFF;
+}
+
+.container {
+    width: 1100px;
+    margin: 0 auto;
+}
+
+
+.header {
+    padding: 40px 0;
+}
+
+.header__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav a {
+    margin: 0 20px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #333;
+}
+
+.demo-btn {
+    background: linear-gradient(90deg, #DB2BD8, #FF6A6A);
+    padding: 10px 25px;
+    border-radius: 20px;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero {
+    padding-top: 40px;
+}
+
+.hero__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.hero__text h1 {
+    font-size: 52px;
+    line-height: 62px;
+    font-weight: 700;
+    color: #1F1F1F;
+}
+
+.hero__phone img {
+    width: 350px;
+}
+
+.implement {
+    padding: 100px 0;
+}
+
+.implement__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.implement__left img {
+    width: 420px;
+}
+
+.implement__right {
+    width: 520px;
+}
+
+.implement__right h2 {
+    font-size: 40px;
+    color: #213547;
+    margin-bottom: 20px;
+}
+
+.implement__right p {
+    font-size: 18px;
+    line-height: 28px;
+    color: #4a4a4a;
+}
+
+.features {
+    padding: 80px 0 100px 0;
+}
+
+.features__inner {
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+}
+
+.feature img {
+    width: 90px;
+    height: 90px;
+    margin-bottom: 15px;
+}
+
+.feature h4 {
+    font-size: 18px;
+    color: #213547;
+}
+.footer {
+    background: #0B1B27;
+    padding: 50px 0;
+    margin-top: 80px;
+}
+
+.footer__inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer__left nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.footer__right img {
+    width: 26px;
+    margin-left: 15px;
+}
+
